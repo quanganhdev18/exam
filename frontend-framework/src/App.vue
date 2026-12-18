@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue'
+import { ref, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { api } from './api'
 import ChristmasLights from './components/ChristmasLights.vue'
@@ -9,10 +9,19 @@ import ChristmasMusic from './components/ChristmasMusic.vue'
 const router = useRouter()
 const dialog = ref(null), target = ref(null), busy = ref(false), error = ref(''), notice = ref('')
 let timer
+function dismissNotice() {
+  clearTimeout(timer)
+  notice.value = ''
+  window.removeEventListener('wheel', dismissNotice)
+  window.removeEventListener('touchmove', dismissNotice)
+}
+onUnmounted(dismissNotice)
 function notify(message) {
   notice.value = message
   clearTimeout(timer)
-  timer = setTimeout(() => notice.value = '', 3000)
+  timer = setTimeout(dismissNotice, 3000)
+  window.addEventListener('wheel', dismissNotice, { passive: true })
+  window.addEventListener('touchmove', dismissNotice, { passive: true })
 }
 function confirmDelete(product, onDeleted) {
   target.value = { product, onDeleted }
@@ -61,7 +70,7 @@ async function remove() {
     <RouterView :key="$route.path" @remove="confirmDelete" @notify="notify"/>
   </main>
   <ChristmasMusic/>
-  <div v-if="notice" role="status" class="alert alert-success position-fixed bottom-0 start-50 translate-middle-x shadow-sm">{{ notice }}</div>
+  <div v-if="notice" role="status" class="app-notice alert alert-success shadow-sm">{{ notice }}</div>
   <dialog ref="dialog" aria-labelledby="confirm" @cancel="busy && $event.preventDefault()">
     <h2 id="confirm">{{ target?.product.deletedAt ? 'Xóa vĩnh viễn?' : 'Chuyển vào thùng rác?' }}</h2>
     <p v-if="target?.product.deletedAt">Bạn sẽ không thể khôi phục “{{ target.product.name }}” sau khi xóa.</p>
@@ -73,3 +82,16 @@ async function remove() {
     </div>
   </dialog>
 </template>
+
+<style scoped>
+.app-notice {
+  position: fixed;
+  top: calc(12px + env(safe-area-inset-top));
+  right: calc(12px + env(safe-area-inset-right));
+  z-index: 1080;
+  max-width: min(360px, calc(100% - 24px - env(safe-area-inset-right)));
+  padding: 10px 16px;
+  margin: 0;
+  pointer-events: none;
+}
+</style>

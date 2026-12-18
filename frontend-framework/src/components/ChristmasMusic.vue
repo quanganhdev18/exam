@@ -96,5 +96,4 @@ button:hover { background:#96192c }
 small { display:block; color:#ffe1a2 }
 input { width:80px; min-width:48px; accent-color:#ffe1a2; cursor:pointer }
 :global(#app) { padding-bottom:calc(80px + env(safe-area-inset-bottom)) }
-:global(#app > [role="status"]) { margin-bottom:calc(90px + env(safe-area-inset-bottom)) }
 </style>
