@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Rừng trong sương",
+      "price": 350000,
+      "description": "Tranh ảnh “Rừng trong sương” in trên giấy mỹ thuật phủ mờ, kích thước 30 × 45 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/28/900/600"
+    },
+    {
+      "id": 2,
+      "name": "Sóng vỗ bờ",
+      "price": 420000,
+      "description": "Tranh ảnh “Sóng vỗ bờ” in trên giấy mỹ thuật phủ mờ, kích thước 40 × 60 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/1011/900/600"
+    },
+    {
+      "id": 3,
+      "name": "Đỉnh núi tuyết",
+      "price": 590000,
+      "description": "Tranh ảnh “Đỉnh núi tuyết” in trên giấy mỹ thuật phủ mờ, kích thước 30 × 45 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/29/900/600"
+    },
+    {
+      "id": 4,
+      "name": "Bến hồ tĩnh lặng",
+      "price": 380000,
+      "description": "Tranh ảnh “Bến hồ tĩnh lặng” in trên giấy mỹ thuật phủ mờ, kích thước 40 × 60 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/16/900/600"
+    },
+    {
+      "id": 5,
+      "name": "Lối mòn xanh",
+      "price": 290000,
+      "description": "Tranh ảnh “Lối mòn xanh” in trên giấy mỹ thuật phủ mờ, kích thước 30 × 45 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/15/900/600"
+    },
+    {
+      "id": 6,
+      "name": "Biển chiều",
+      "price": 450000,
+      "description": "Tranh ảnh “Biển chiều” in trên giấy mỹ thuật phủ mờ, kích thước 40 × 60 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/1002/900/600"
+    },
+    {
+      "id": 7,
+      "name": "Miền đồi xa",
+      "price": 520000,
+      "description": "Tranh ảnh “Miền đồi xa” in trên giấy mỹ thuật phủ mờ, kích thước 30 × 45 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/10/900/600"
+    },
+    {
+      "id": 8,
+      "name": "Dòng thác",
+      "price": 390000,
+      "description": "Tranh ảnh “Dòng thác” in trên giấy mỹ thuật phủ mờ, kích thước 40 × 60 cm. Sản phẩm chưa bao gồm khung.",
+      "image": "https://picsum.photos/id/1039/900/600"
+    },
+    {
+      "name": "sadfgb",
+      "price": 5434,
+      "image": "https://picsum.photos/seed/y4pm187m3v/900/600",
+      "description": "hfghfg vfdvf",
+      "id": 9
+    }
+  ]
+}
