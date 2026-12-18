@@ -51,19 +51,6 @@ async function remove() {
   <header>
     <WinterVillage/>
     <ChristmasLights/>
-    <div class="container d-flex align-items-center gap-3">
-    <RouterLink to="/products" class="brand">
-      <svg viewBox="0 0 40 46" width="38" height="44" aria-hidden="true">
-        <path fill="#fcd784" d="M18 37h4v8h-4zM20 0l2 5 6 .5-4.5 4 1.5 5-5-3-5 3 1.5-5-4.5-4 6-.5z"/>
-        <path fill="#a5e0bc" d="M20 12 2 39h36z"/>
-        <path fill="#e5f7de" d="M20 12 6 31h28zM20 11 10 23h20z"/>
-        <g fill="#d03943"><circle cx="17" cy="21" r="2"/><circle cx="24" cy="28" r="2"/><circle cx="14" cy="35" r="2"/></g>
-      </svg>
-      Folio
-    </RouterLink>
-    <span class="subtitle">Quản lý sản phẩm</span>
-    <span class="ms-auto avatar">QT</span>
-    </div>
     <div class="greeting" aria-hidden="true">Merry Christmas</div>
   </header>
   <main class="container py-4 py-md-5">
